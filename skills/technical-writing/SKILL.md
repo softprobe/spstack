@@ -22,11 +22,9 @@ Write so a tired engineer understands on the first read.
 
 ## Public product writing
 
-Lead with what the reader can do and why it matters. Explain how the product delivers the outcome. Use the strongest claim supported by the implementation or a verified result, and keep the conditions that define it. A published storage rate needs its storage class, region, tier, and source. A measured speed needs its workload and a link to the benchmark.
+Write to encourage adoption. Lead with the strongest benefit the intended reader can get today. Show what works for their use case, back it up with a concrete example or verified result, and give them a clear next step.
 
-Name the design choice behind the benefit. For example, "Capture the whole session. Query on demand. A lookup by session ID and time range keeps the read focused as your archive grows." Give a cost breakdown when the reader is estimating a total bill. Put that breakdown in pricing or sizing guidance when the page explains the design.
-
-Include a limitation beside the claim or step it affects when it changes whether the reader can get the stated result, make a purchase or deployment decision, or act safely. Put detailed setup requirements in the relevant guide. A failed benchmark setup belongs in the engineering record. Rerun with supported settings and use the verified result in public copy.
+Scope claims to the supported workflow. Bring up a constraint only if it changes what those readers should expect or do. When it applies, show the path that works. Put details for other workflows in the guides where those readers need them.
 
 ## Pick the mode first (Diátaxis)
 
