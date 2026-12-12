@@ -33,6 +33,8 @@ For a quick ballpark the user asked for, one run is enough. Still check question
 - Call the verdict inconclusive when you claim a difference but cannot name the limiter, when a side ran untuned, or when you could not check questions 4 and 7. Name the gap.
 - Keep a PR body to one primary number. Put the runs, range, and limiter evidence in a linked artifact or notes file.
 
+For public product copy, give the verified result, its unit and workload, and a link to the report. Keep the complete methodology and discarded runs in the report or engineering record. If a setup error caused an invalid result, correct the setup and rerun before making a product claim. Document supported settings where readers run or size the product.
+
 ## Other perf material
 
 - Vet the **Perf issue** playbook's baseline before the playbook plans from it, and every number after that.

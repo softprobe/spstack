@@ -1,6 +1,6 @@
 ---
 name: technical-writing
-description: "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages."
+description: "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, public product copy, RFCs, READMEs, PR descriptions, or commit messages."
 disable-model-invocation: true
 ---
 
@@ -19,6 +19,12 @@ Write so a tired engineer understands on the first read.
 - Mix sentence lengths. Split the sentence that carries two thoughts. Keep the long sentence that carries one.
 - Have a view in explanation. Keep reference dry.
 - Be specific. Not "schema changes can cause issues" but "a column rename fails the build".
+
+## Public product writing
+
+Write to encourage adoption. Lead with the strongest benefit the intended reader can get today. Show what works for their use case, back it up with a concrete example or verified result, and give them a clear next step.
+
+Scope claims to the supported workflow. Bring up a constraint only if it changes what those readers should expect or do. When it applies, show the path that works. Put details for other workflows in the guides where those readers need them.
 
 ## Pick the mode first (Diátaxis)
 
