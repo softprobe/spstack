@@ -38,3 +38,4 @@ Rule numbers are stable ids that other skills cite. A removed rule leaves a gap.
 31. Use the plain word: "use", not "utilize" or "leverage".
 32. No metaphor, aphorism, personified code, or figurative verb where a literal phrase exists.
 33. Write whole sentences with their articles and verbs. Spell out arrows and abbreviations.
+34. In public product copy, keep the supported path easy to see. Cut caveats about cases outside the intended reader's workflow. Keep the facts they need to read a claim accurately or take the next step.
