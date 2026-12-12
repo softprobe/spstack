@@ -1,6 +1,6 @@
 ---
 name: technical-writing
-description: "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages."
+description: "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, public product copy, RFCs, READMEs, PR descriptions, or commit messages."
 disable-model-invocation: true
 ---
 
@@ -19,6 +19,14 @@ Write so a tired engineer understands on the first read.
 - Mix sentence lengths. Split the sentence that carries two thoughts. Keep the long sentence that carries one.
 - Have a view in explanation. Keep reference dry.
 - Be specific. Not "schema changes can cause issues" but "a column rename fails the build".
+
+## Public product writing
+
+Lead with what the reader can do and why it matters. Explain how the product delivers the outcome. Use the strongest claim supported by the implementation or a verified result, and keep the conditions that define it. A published storage rate needs its storage class, region, tier, and source. A measured speed needs its workload and a link to the benchmark.
+
+Name the design choice behind the benefit. For example, "Capture the whole session. Query on demand. A lookup by session ID and time range keeps the read focused as your archive grows." Give a cost breakdown when the reader is estimating a total bill. Put that breakdown in pricing or sizing guidance when the page explains the design.
+
+Include a limitation beside the claim or step it affects when it changes whether the reader can get the stated result, make a purchase or deployment decision, or act safely. Put detailed setup requirements in the relevant guide. A failed benchmark setup belongs in the engineering record. Rerun with supported settings and use the verified result in public copy.
 
 ## Pick the mode first (Diátaxis)
 
