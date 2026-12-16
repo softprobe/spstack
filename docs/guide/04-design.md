@@ -108,7 +108,7 @@ For a migration, state the bar in the prompt:
 /poteto-mode plan the migration of our ui library to the new styling system. small verifiable PRs, each with visual regression checks. the result must match the original exactly, bugs included.
 ```
 
-"bugs included" keeps the migration from quietly fixing things on the way, which would make the old and new output impossible to compare. For a project that spans many days, you can commit the plan to the repo for a while so other agents see the work in progress. Delete it when the work lands.
+"bugs included" keeps the migration from quietly fixing things on the way, which would make the old and new output impossible to compare. Keep the plan in a temporary directory outside the repository. Share the PR sequence and progress in the tracking issue for work that spans several days.
 
 ## How much design work does a task deserve?
 

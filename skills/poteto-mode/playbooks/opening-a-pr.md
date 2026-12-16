@@ -6,6 +6,8 @@ Work from a git worktree off trunk, and keep unrelated work out of it. Rebase in
 
 Recheck the **Scope gate** in [`../SKILL.md`](../SKILL.md) against the final diff. Every change must map to a requested acceptance condition or a proven dependency. Move unrelated improvements to follow-up notes and remove them from the branch.
 
+Review every changed document against the [repository documentation rule](../../technical-writing/SKILL.md#repository-documentation). Move any one-off plans and reports outside the checkout before opening the PR.
+
 Title: `type(scope): subject`, naming a real symbol when one carries the change. Body: a one-minute briefing under 40 lines with these `##` headings in order, dropping empty ones: `## Why`, `## What changed`, `## Scope`, `## Tradeoffs` (only rejected alternatives a reviewer would otherwise ask about), `## Blast Radius`, `## Verification`.
 
 Stack follow-ups by base branch. Open PRs ready, through the run's PR tool with `draft: false`. Without one, use `gh pr create` without `--draft`, or `origin pr create --status open` when Origin's CLI resolves the repository. Opening a PR does not start a babysit.
