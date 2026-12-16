@@ -14,6 +14,12 @@ Write so a tired engineer understands on the first read.
 - Write the real symbol, file, flag, or command name, not a synonym or a description of it.
 - Don't invent jargon. Use the words a developer would say out loud. Say what a named pattern means the first time.
 
+## Repository documentation
+
+Commit documentation only when readers will need it after the task ends. Put lasting procedures, contracts, and design decisions in an existing guide or reference when possible.
+
+Keep one-off plans and reports in a temporary directory outside the repository. This includes migration inventories, progress updates, handoff notes, and verification reports. Summarize findings reviewers need in the issue or PR.
+
 ## Vary the rhythm
 
 - Mix sentence lengths. Split the sentence that carries two thoughts. Keep the long sentence that carries one.
